@@ -2,7 +2,7 @@
 
 Élève ingénieur en Génie des Systèmes Industriels (4e année) à l'EHEI, Oujda, Maroc.
 
-**[Voir mon CV en ligne](https://elkalaimohammed.github.io/elkalaimohammed/)** | [CV en PDF](CV_Mohammed_Elkalai.pdf) | [mohammedelkalai059@gmail.com](mailto:mohammedelkalai059@gmail.com)
+**[Voir mon CV en ligne]([https://elkalaimohammed.github.io/elkalaimohammed/](https://elkalaimohammed.github.io/elkalaimohammed/))** | [CV en PDF](CV_Mohammed_Elkalai.pdf) | [mohammedelkalai059@gmail.com](mailto:mohammedelkalai059@gmail.com)
 
 Je m'intéresse à l'optimisation des processus industriels, à l'automatisation et à l'amélioration continue.
 
